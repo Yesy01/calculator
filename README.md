@@ -1,6 +1,6 @@
 #  Calculator  
 
-A simple, fully functional calculator built with **JavaScript**, supporting both **button clicks** and **keyboard input**.  
+A calculator exercise built with **JavaScript**, supporting both **button clicks** and **keyboard input**.
 
 This project was implemented **without using `eval()`**, prioritizing **security** and **safe expression handling**.  
 
@@ -38,7 +38,11 @@ This project helped me:
 
 ---
 
-##  How to Run  
-1. Clone this repository:  
-   ```bash
-   git clone https://github.com/your-username/calculator.git
+## Project files
+
+```bash
+git clone https://github.com/Yesy01/calculator.git
+cd calculator
+```
+
+This checkout contains the JavaScript and CSS. The HTML page that supplies the display and buttons is missing, so the calculator cannot run directly from this branch.
